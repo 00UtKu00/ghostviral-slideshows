@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ghostviral-slideshows": {
+      "type": "http",
+      "url": "https://ghostviralai.com/mcp/slideshows"
+    }
+  }
+}
