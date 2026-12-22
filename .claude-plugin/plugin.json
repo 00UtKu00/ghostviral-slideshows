@@ -1,8 +1,8 @@
 {
   "name": "ghostviral-slideshows",
   "displayName": "GhostViral Slideshows",
-  "version": "1.0.0",
-  "description": "Make photo carousels for TikTok and Instagram from a topic: slides written for you, stock photos or pixel art drawn by code, rendered as images and ready to post.",
+  "version": "1.0.1",
+  "description": "Make photo carousels for TikTok and Instagram from a topic. The slide text is written by an AI model run by DeepSeek, not by Claude. Stock photos or pixel art drawn by code, rendered as images and ready to post.",
   "author": { "name": "GhostViral AI", "url": "https://ghostviralai.com" },
   "homepage": "https://ghostviralai.com/docs/slideshows-connector",
   "repository": "https://github.com/00UtKu00/ghostviral-slideshows",
