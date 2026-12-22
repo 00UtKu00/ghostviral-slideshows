@@ -5,6 +5,10 @@
   "description": "Make photo carousels for TikTok and Instagram from a topic: slides written for you, stock photos or pixel art drawn by code, rendered as images and ready to post.",
   "author": { "name": "GhostViral AI", "url": "https://ghostviralai.com" },
   "homepage": "https://ghostviralai.com/docs/slideshows-connector",
+  "repository": "https://github.com/00UtKu00/ghostviral-slideshows",
+  "documentationUrl": "https://ghostviralai.com/docs/slideshows-connector",
+  "supportUrl": "https://ghostviralai.com/docs/slideshows-connector",
+  "termsOfServiceUrl": "https://ghostviralai.com/terms",
   "privacyPolicyUrl": "https://ghostviralai.com/privacy",
   "license": "MIT",
   "keywords": ["slideshow", "carousel", "tiktok", "instagram", "pixel art"]
